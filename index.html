@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <!-- 01. CONFIGURAÇÕES DO DOCUMENTO -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pata & Cia: carinho, produtos e cuidados especiais para cães e gatos.">
+    <title>Pata & Cia | Pet Shop</title>
+
+    <!-- 02. FOLHA DE ESTILOS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- 03. FONTES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- 04. CABEÇALHO E MENU -->
+    <header class="cabecalho" id="inicio">
+        <div class="container cabecalho-conteudo">
+
+            <a class="logo" href="#inicio" aria-label="Pata e Cia - página inicial">
+                <span class="logo-icone" aria-hidden="true">🐾</span>
+                <span>Pata <strong>&amp; Cia</strong></span>
+            </a>
+
+            <nav class="menu" aria-label="Navegação principal">
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#produtos">Produtos</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+
+            <a class="botao botao-menu" href="#contato">Fale conosco</a>
+
+        </div>
+    </header>
+
+    <!-- 05. CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <!-- 06. BANNER PRINCIPAL -->
+        <section class="banner" aria-labelledby="titulo-principal">
+            <div class="container banner-conteudo">
+
+                <div class="banner-texto">
+                    <span class="etiqueta">🐶 O lugar preferido do seu melhor amigo</span>
+
+                    <h1 id="titulo-principal">
+                        Seu pet merece todo esse <span>carinho!</span>
+                    </h1>
+
+                    <p>
+                        Aqui na Pata &amp; Cia, seu melhor amigo encontra cuidado,
+                        diversão e muito amor em cada visita.
+                    </p>
+
+                    <a class="botao" href="#servicos">
+                        Conheça nossos serviços
+                    </a>
+                </div>
+
+                <div class="banner-imagem">
+                    <img
+                        src="img/cachorro.jpg"
+                        alt="Ilustração de um cachorro feliz"
+                    >
+
+                    <span class="adesivo adesivo-um" aria-hidden="true">♡ Amor</span>
+                    <span class="adesivo adesivo-dois" aria-hidden="true">🐾</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 07. SOBRE A EMPRESA -->
+        <section class="secao sobre" id="sobre" aria-labelledby="titulo-sobre">
+            <div class="container sobre-conteudo">
+
+                <div class="sobre-imagem">
+                    <img
+                        src="img/cachorros-brincando.jpg"
+                        alt="Ilustração de cachorros brincando"
+                        loading="lazy"
+                    >
+                </div>
+
+                <div class="sobre-texto">
+                    <span class="subtitulo">QUEM SOMOS</span>
+
+                    <h2 id="titulo-sobre">
+                        Muito mais que um Pet Shop!
+                    </h2>
+
+                    <p>
+                        A Pata &amp; Cia nasceu para deixar a vida dos pets ainda
+                        mais feliz. Acreditamos que cães e gatos merecem atenção,
+                        respeito e muito carinho.
+                    </p>
+
+                    <p>
+                        Por isso, reunimos produtos e serviços em um só lugar,
+                        buscando oferecer praticidade e uma experiência especial
+                        para cada animal e sua família.
+                    </p>
+
+                    <a class="link-destaque" href="#contato">
+                        Venha nos conhecer →
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 08. SERVIÇOS -->
+        <section class="secao servicos" id="servicos" aria-labelledby="titulo-servicos">
+            <div class="container">
+
+                <div class="cabecalho-secao">
+                    <span class="subtitulo">CUIDADO EM CADA DETALHE</span>
+
+                    <h2 id="titulo-servicos">Nossos serviços</h2>
+
+                    <p>
+                        Tudo para manter seu melhor amigo limpinho,
+                        feliz e bem cuidado.
+                    </p>
+                </div>
+
+                <div class="grade-servicos">
+
+                    <article class="card-servico">
+                        <img
+                            src="img/banho.jpg"
+                            alt="Ilustração de cachorro tomando banho"
+                            loading="lazy"
+                        >
+
+                        <div class="card-conteudo">
+                            <span class="card-emoji" aria-hidden="true">🫧</span>
+                            <h3>Banho</h3>
+                            <p>
+                                Higiene, cuidado e aquele cheirinho gostoso
+                                para seu pet.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="card-servico">
+                        <img
+                            src="img/tosa.jpg"
+                            alt="Ilustração de cachorro sendo tosado"
+                            loading="lazy"
+                        >
+
+                        <div class="card-conteudo">
+                            <span class="card-emoji" aria-hidden="true">✂️</span>
+                            <h3>Tosa</h3>
+                            <p>
+                                Conforto e cuidado com o visual do seu companheiro.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="card-servico">
+                        <img
+                            src="img/cuidados.jpg"
+                            alt="Ilustração de cuidados com a saúde de um cachorro"
+                            loading="lazy"
+                        >
+
+                        <div class="card-conteudo">
+                            <span class="card-emoji" aria-hidden="true">💚</span>
+                            <h3>Cuidados</h3>
+                            <p>
+                                Atenção especial ao bem-estar dos nossos
+                                amigos de quatro patas.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 09. PRODUTOS -->
+        <section class="secao produtos" id="produtos" aria-labelledby="titulo-produtos">
+            <div class="container">
+
+                <div class="cabecalho-secao">
+                    <span class="subtitulo">UM MUNDO DE ALEGRIA</span>
+
+                    <h2 id="titulo-produtos">
+                        Tudo o que seu pet precisa
+                    </h2>
+
+                    <p>
+                        Encontre opções para cuidar, brincar e mimar quem você ama.
+                    </p>
+                </div>
+
+                <div class="grade-produtos">
+
+                    <article class="card-produto">
+                        <img
+                            src="img/racao.jpg"
+                            alt="Ilustração de ração para animais"
+                            loading="lazy"
+                        >
+
+                        <div class="card-conteudo">
+                            <h3>Rações e alimentos</h3>
+                            <p>
+                                Opções para uma alimentação equilibrada.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="card-produto">
+                        <img
+                            src="img/brinquedos.jpg"
+                            alt="Ilustração de brinquedos para animais"
+                            loading="lazy"
+                        >
+
+                        <div class="card-conteudo">
+                            <h3>Brinquedos</h3>
+                            <p>
+                                Diversão para movimentar o dia do seu pet.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="card-produto">
+                        <img
+                            src="img/acessorios.jpg"
+                            alt="Ilustração de acessórios para animais"
+                            loading="lazy"
+                        >
+
+                        <div class="card-conteudo">
+                            <h3>Acessórios</h3>
+                            <p>
+                                Peças práticas e cheias de personalidade.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 11. DEPOIMENTOS -->
+        <section class="secao depoimentos" id="depoimentos" aria-labelledby="titulo-depoimentos">
+            <div class="container">
+
+                <div class="cabecalho-secao">
+                    <span class="subtitulo">AMOR QUE SE COMPARTILHA</span>
+
+                    <h2 id="titulo-depoimentos">
+                        Quem ama, recomenda!
+                    </h2>
+
+                    <p>
+                        Alguns recadinhos de quem já conhece a Pata &amp; Cia.
+                    </p>
+                </div>
+
+                <div class="grade-depoimentos">
+
+                    <article class="card-depoimento">
+                        <p class="estrelas" aria-label="5 de 5 estrelas">
+                            ★★★★★
+                        </p>
+
+                        <blockquote>
+                            “Atendimento muito carinhoso! Meu cachorro voltou
+                            feliz e cheiroso.”
+                        </blockquote>
+
+                        <p class="cliente">— Marina, tutora do Toby</p>
+                    </article>
+
+                    <article class="card-depoimento">
+                        <p class="estrelas" aria-label="5 de 5 estrelas">
+                            ★★★★★
+                        </p>
+
+                        <blockquote>
+                            “Adorei a variedade de produtos. Encontrei tudo
+                            o que precisava!”
+                        </blockquote>
+
+                        <p class="cliente">— Lucas, tutor da Mel</p>
+                    </article>
+
+                    <article class="card-depoimento">
+                        <p class="estrelas" aria-label="5 de 5 estrelas">
+                            ★★★★★
+                        </p>
+
+                        <blockquote>
+                            “Um lugar acolhedor, com muito cuidado e atenção
+                            aos animais.”
+                        </blockquote>
+
+                        <p class="cliente">— Ana, tutora do Nico</p>
+                    </article>
+
+                </div>
+
+                <p class="aviso-depoimentos">
+                    *Depoimentos ilustrativos para este projeto acadêmico.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- 12. CONTATO -->
+        <section class="secao contato" id="contato" aria-labelledby="titulo-contato">
+            <div class="container contato-conteudo">
+
+                <div class="contato-texto">
+                    <span class="subtitulo">VAMOS CONVERSAR?</span>
+
+                    <h2 id="titulo-contato">
+                        Seu melhor amigo está esperando por você!
+                    </h2>
+
+                    <p>
+                        Entre em contato para conhecer nossos serviços
+                        e tirar suas dúvidas.
+                    </p>
+
+                    <address>
+                        <p><strong>Telefone:</strong> (38) 99999-0000</p>
+                        <p><strong>Endereço:</strong> Rua dos Bichinhos, 123 — Paracatu/MG</p>
+                        <p><strong>Horário:</strong> Segunda a sábado, das 8h às 18h</p>
+                        <p><strong>Instagram:</strong> @pataecia.pet</p>
+                    </address>
+                </div>
+
+                <form class="formulario" action="#" method="get">
+                    <h3>Envie uma mensagem</h3>
+
+                    <label for="nome">Seu nome</label>
+                    <input
+                        type="text"
+                        id="nome"
+                        name="nome"
+                        placeholder="Digite seu nome"
+                        required
+                    >
+
+                    <label for="email">Seu e-mail</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Digite seu e-mail"
+                        required
+                    >
+
+                    <label for="mensagem">Mensagem</label>
+                    <textarea
+                        id="mensagem"
+                        name="mensagem"
+                        rows="4"
+                        placeholder="Como podemos ajudar?"
+                        required
+                    ></textarea>
+
+                    <button class="botao" type="submit">
+                        Enviar mensagem
+                    </button>
+
+                    <p class="nota-formulario">
+                        Formulário demonstrativo para o projeto acadêmico.
+                    </p>
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 13. RODAPÉ -->
+    <footer class="rodape">
+        <div class="container rodape-conteudo">
+
+            <a class="logo logo-rodape" href="#inicio">
+                <span class="logo-icone" aria-hidden="true">🐾</span>
+                <span>Pata <strong>&amp; Cia</strong></span>
+            </a>
+
+            <p>Todo carinho merece quatro patas!</p>
+
+            <nav class="redes-sociais" aria-label="Redes sociais">
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                    Instagram
+                </a>
+
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
+                    Facebook
+                </a>
+            </nav>
+
+            <small>
+                &copy; 2026 Pata &amp; Cia. Projeto fictício desenvolvido
+                para atividade acadêmica.
+            </small>
+
+        </div>
+    </footer>
+
+</body>
+</html>
